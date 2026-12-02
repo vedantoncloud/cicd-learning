@@ -1,0 +1,13 @@
+
+name: First CI/CD Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print success message
+        run: echo "My first GitHub Actions workflow is working!"
