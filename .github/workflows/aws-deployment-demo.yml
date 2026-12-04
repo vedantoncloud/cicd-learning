@@ -1,0 +1,25 @@
+
+name: AWS Deployment Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deployment-demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Simulate Docker build
+        run: echo "Building Docker image..."
+
+      - name: Simulate AWS authentication
+        run: echo "AWS OIDC authentication would happen here..."
+
+      - name: Simulate image push
+        run: echo "Pushing image to Amazon ECR..."
+
+      - name: Simulate deployment
+        run: echo "Deploying application to AWS ECS..."
